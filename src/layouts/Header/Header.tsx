@@ -2,11 +2,12 @@ import React from "react";
 import { motion } from "framer-motion";
 import { images } from "../../constants";
 import { scaleVariants } from "./index";
+import { AppWrapper } from "../../components/wrapper";
 import "../scss/Header.scss";
 
-export const Header: React.FC = () => {
+const Header: React.FC = () => {
   return (
-    <div id="home" className="app__header app__flex">
+    <div className="app__header app__flex">
       <motion.div
         whileInView={{ x: [-100, 0], opacity: [0, 1] }}
         transition={{ duration: 0.5 }}
@@ -34,7 +35,7 @@ export const Header: React.FC = () => {
         transition={{ duration: 0.5, delayChildren: 0.5 }}
         className="app__header-img"
       >
-        <img src={images.profile1} alt="profile_bg" /> 
+        <img src={images.logo} alt="profile_bg" /> 
         <motion.img
           whileInView={{ scale: [0, 1] }}
           transition={{ duration: 1, ease: "easeInOut" }}
@@ -46,7 +47,6 @@ export const Header: React.FC = () => {
 
       <motion.div
         variants={scaleVariants}
-        //whileInView={scaleVariants.whileInView}
         initial="hidden"
         whileInView="visible"
         className="app__header-circles"
@@ -60,3 +60,6 @@ export const Header: React.FC = () => {
     </div>
   );
 };
+
+
+export default AppWrapper({ Component: Header, idName: "Home" });

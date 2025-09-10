@@ -36,7 +36,6 @@ import bolt from '../assets/images/bolt.png';
 import nb from '../assets/images/nb.png';
 import skype from '../assets/images/skype.png';
 import spotify from '../assets/images/spotify.png';
-import profile1 from '../assets/images/profile1.png';
 
 export const images = {
   email,
@@ -74,5 +73,4 @@ export const images = {
   skype,
   spotify,
   go,
-  profile1,
 };

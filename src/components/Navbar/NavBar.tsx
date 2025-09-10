@@ -1,36 +1,29 @@
 import React, { useState } from "react";
 import "./NavBar.scss";
-import { navItems, socialMediaLinks } from ".";
+import { navItems } from ".";
 import { HiMenuAlt4, HiX } from "react-icons/hi";
 import { motion } from "framer-motion";
 import { Conditional } from "../conditional/Conditional";
+import { images } from "../../constants";
 
 export const NavBar: React.FC = () => {
   const [toggle, setToggle] = useState(false);
   return (
     <nav className="app__navbar">
       <div className="app__navbar-logo">
-        <a href="/">ACAZUMAH</a>
+        <a href="/">
+          <img src={images.logo} />
+        </a>
       </div>
       <ul className="app__navbar-links">
         {navItems.map((item) => (
           <li className="app__flex p-text" key={`link-${item}`}>
             <div />
-
             <a href={`#${item}`}>{item}</a>
           </li>
         ))}
       </ul>
 
-      <div className="app__navbar-social">
-        {socialMediaLinks.map((Item, index) => (
-          <div key={index} className="app__flex">
-            <a href={Item.link} target="_blank" rel="noreferrer">
-              <Item.Icon />
-            </a>
-          </div>
-        ))}
-      </div>
       <div className="app__navbar-menu">
         <HiMenuAlt4 onClick={() => setToggle(true)} />
 
