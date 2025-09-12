@@ -16,7 +16,6 @@ import react from '../assets/images/react.png';
 import redux from '../assets/images/redux.png';
 import sass from '../assets/images/sass.png';
 import typescript from '../assets/images/typescript.png';
-import vue from '../assets/images/vue.png';
 import go from "../assets/images/go.png"
 import ts from "../assets/images/ts.png"
 
@@ -36,8 +35,18 @@ import bolt from '../assets/images/bolt.png';
 import nb from '../assets/images/nb.png';
 import skype from '../assets/images/skype.png';
 import spotify from '../assets/images/spotify.png';
+import mongodb from '../assets/images/MongoDB.png';
+import express from '../assets/images/Express.png';
+import antDesign from '../assets/images/Ant Design.png';
+import docker from '../assets/images/Docker.png';
+import socket from '../assets/images/Socket.io.png';
 
 export const images = {
+  socket,
+  docker,
+  antDesign,
+  express,
+  mongodb,
   email,
   mobile,
   api,
@@ -57,7 +66,6 @@ export const images = {
   redux,
   sass,
   typescript,
-  vue,
   about01,
   about02,
   about03,

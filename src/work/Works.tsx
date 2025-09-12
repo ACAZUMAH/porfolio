@@ -7,7 +7,7 @@ import { AppWrapper, MotionWrapper } from '../components/wrapper';
 import { useQueryWorks } from './hooks/useQueryWorks';
 import type { work } from './interfaces';
 
-const Works = () => {
+const Works: React.FC = () => {
   //const [works, setWorks] = useState([]);
   const [filterWork, setFilterWork] = useState<work[]>([]);
   const [activeFilter, setActiveFilter] = useState('All');
