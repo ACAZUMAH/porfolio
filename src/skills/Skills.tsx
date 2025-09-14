@@ -1,11 +1,13 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Tooltip } from "react-tooltip";
+import { Tooltip as ReactTooltip } from "react-tooltip";
 import { skills } from "./constant";
 import "./scss/Skills.scss";
 import { AppWrapper, MotionWrapper } from "../components/wrapper";
+import { useGetExperience } from "./hooks/useExperience";
 
 const Skills: React.FC = () => {
+  const { experiences } = useGetExperience()
   return (
     <>
       <h2 className="head-text">
@@ -31,21 +33,20 @@ const Skills: React.FC = () => {
             </motion.div>
           ))}
         </motion.div>
-        {/* <div className="app__skills-exp">
+        <div className="app__skills-exp">
           {experiences.map((experience) => (
             <motion.div className="app__skills-exp-item" key={experience.year}>
               <div className="app__skills-exp-year">
                 <p className="bold-text">{experience.year}</p>
               </div>
               <motion.div className="app__skills-exp-works">
-                {experience.works.map((work) => (
+                {experience?.workExperience?.map((work: any) => (
                   <>
                     <motion.div
                       whileInView={{ opacity: [0, 1] }}
                       transition={{ duration: 0.5 }}
                       className="app__skills-exp-work"
-                      data-tip
-                      data-for={work.name}
+                      data-tooltip-id={work.name}
                       key={work.name}
                     >
                       <h4 className="bold-text">{work.name}</h4>
@@ -53,18 +54,16 @@ const Skills: React.FC = () => {
                     </motion.div>
                     <ReactTooltip
                       id={work.name}
-                      effect="solid"
-                      arrowColor="#fff"
+                      place="top"
                       className="skills-tooltip"
-                    >
-                      {work.desc}
-                    </ReactTooltip>
+                      content={work.desc}
+                    />
                   </>
                 ))}
               </motion.div>
             </motion.div>
           ))}
-        </div> */}
+        </div>
       </div>
     </>
   );

@@ -12,7 +12,7 @@ const Works: React.FC = () => {
   const [filterWork, setFilterWork] = useState<work[]>([]);
   const [activeFilter, setActiveFilter] = useState('All');
   const [animateCard, setAnimateCard] = useState({ y: 0, opacity: 1 });
-  const { works, loading, error } = useQueryWorks({ tags: [ activeFilter ]});
+  const { works } = useQueryWorks({ tags: [ activeFilter ]});
 
   useEffect(() => {
     setFilterWork(works);

@@ -28,13 +28,12 @@ export const useQueryWorks = (filters: filters) => {
         );
 
         const result = res.documents;
-        //console.log("Fetched works:", result);
 
         setWorks(result);
-
-        setLoading(false);
       } catch (error) {
         setError(`Failed to fetch works: ${error}`);
+        setLoading(false);
+      } finally {
         setLoading(false);
       }
     };
