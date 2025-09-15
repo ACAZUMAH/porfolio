@@ -77,6 +77,6 @@ export default AppWrapper({
     Component: Testimonial,
     classNames: "app__testimonial",
   }),
-  idName: "Testimonial",
+  idName: "Testimonials",
   classNames: "app__primarybg",
 });

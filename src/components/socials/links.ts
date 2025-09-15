@@ -4,14 +4,14 @@ export const navItems = ["Home", "About", "Work", "Skills", "Contact"] as const;
 export const socialMediaLinks = [
   {
     Icon: AiFillGithub,
-    link: "",
+    link: "https://github.com/ACAZUMAH",
   },
   {
     Icon: AiFillGitlab,
-    link: "",
+    link: "https://gitlab.com/ACAZUMAH",
   },
   {
     Icon: AiFillLinkedin,
-    link: "",
+    link: "https://www.linkedin.com/in/caleb-azumah-052620284",
   },
 ];
